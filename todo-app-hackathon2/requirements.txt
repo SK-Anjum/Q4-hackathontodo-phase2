@@ -1,0 +1,2 @@
+# No external dependencies required - using standard Python library only
+# This file exists to maintain project structure consistency
